@@ -6,6 +6,13 @@ Pi Multitool is an open-source handheld device. A Raspberry Pi 3B reads a 6+1 mi
 
 **Status:** the housing is printed and the software runs on the real hardware. The display shows the drone detection mode. The screenshots below come from the PC simulation (`--sim`) with simulated microphones and camera. The web interface is in German.
 
+## The finished device
+
+| | |
+|---|---|
+| <img src="docs/photo-housing.jpg" width="330" alt="The printed Pi Multitool housing in a hand: the front with the microphone array ring and the camera, and the handle with the TPU grip pad"> | <img src="docs/photo-display-drone-detection.jpg" width="330" alt="The display of the Pi Multitool in drone detection mode with the direction plot, the probability bar and the list of last events, next to the keypad"> |
+| The printed housing with the diffuser ring and the TPU grip pad | The display in drone detection mode, next to the keypad |
+
 ## Modes
 
 | Mode | What it does |
