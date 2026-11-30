@@ -4,7 +4,7 @@ Pi Multitool is an open-source handheld device. A Raspberry Pi 3B reads a 6+1 mi
 
 ![Exploded view of the 3D-printed housing: front shell, module carrier, diffuser ring, handle with TPU grip pads and back cover](CAD/Gehaeuse_V2/Vorschau_explosion.jpg)
 
-**Status:** the software is complete and tested in the PC simulation (`--sim`). It has not run on the real hardware yet. The screenshots below come from the simulation with simulated microphones and camera. The web interface is in German.
+**Status:** the housing is printed and the software runs on the real hardware. The display shows the drone detection mode. The screenshots below come from the PC simulation (`--sim`) with simulated microphones and camera. The web interface is in German.
 
 ## Modes
 
