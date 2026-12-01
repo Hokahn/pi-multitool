@@ -1,47 +1,49 @@
-# Pi Multitool – Software
+# Pi Multitool: software
 
-Alles Wichtige steht in der Word-Dokumentation (Ordner `Dokumentation`). Hier nur das Nötigste.
+The full guide is the Word manual in the folder `Dokumentation` (German). This page holds the essentials.
 
-## Ordner
+## Folders
 
-| Ordner | Inhalt |
+| Folder | Contents |
 | --- | --- |
-| `multitool/` | das Programm (Python) |
-| `tools/` | Testwerkzeuge für die Inbetriebnahme |
-| `firmware/` | Firmware für den RP2040-Zero (.uf2) |
-| `models/` | YAMNet-Modell für Geräuschklassen |
+| `multitool/` | The program (Python) |
+| `tools/` | Test tools for the first start-up |
+| `firmware/` | Firmware for the RP2040-Zero (.uf2) |
+| `models/` | YAMNet model for sound classes |
 | `systemd/` | Autostart |
-| `install.sh` | Installation auf dem Pi |
-| `install_extras.sh` | optional: Laufzeit für YAMNet und BirdNET |
+| `install.sh` | Installation on the Pi |
+| `install_extras.sh` | Optional: runtime for YAMNet and BirdNET |
 
-## Installation (Kurzform)
+## Installation (short version)
+
+Run these commands in PowerShell on the Windows PC, then on the Pi:
 
 ```
-scp -r software hokahn@multitool.local:~/      (am Windows-PC, PowerShell)
-ssh hokahn@multitool.local
+scp -r software your-user@multitool.local:~/
+ssh your-user@multitool.local
 sudo bash ~/software/install.sh
 ```
 
-Danach im Browser `http://multitool.local` öffnen.
+Then open `http://multitool.local` in the browser.
 
-## Am PC ausprobieren (Simulation)
+## Try it on a PC (simulation)
 
-Mit Python 3.10 oder neuer:
+Use Python 3.10 or newer:
 
 ```
 pip install numpy scipy opencv-python-headless pillow pyyaml flask qrcode
 python -m multitool --sim
 ```
 
-Dann `http://localhost:8080` öffnen. Mikrofone, Kamera und Akku werden simuliert.
+Then open `http://localhost:8080`. The program simulates the microphones, the camera and the battery.
 
-## Nützliche Befehle auf dem Pi
+## Useful commands on the Pi
 
 ```
-sudo systemctl status multitool       läuft es?
-sudo journalctl -u multitool -f       Meldungen live ansehen (Ctrl+C beendet)
-sudo systemctl restart multitool      neu starten
-multitool-test                        Liste der Tests
+sudo systemctl status multitool       is it running?
+sudo journalctl -u multitool -f       watch the messages live (Ctrl+C stops)
+sudo systemctl restart multitool      restart
+multitool-test                        list of tests
 ```
 
-Einstellungen: `/opt/multitool/data/config.yaml`, Aufnahmen: `/opt/multitool/data/recordings/`.
+The settings are in `/opt/multitool/data/config.yaml`. The recordings are in `/opt/multitool/data/recordings/`.
